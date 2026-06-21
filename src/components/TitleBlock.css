@@ -1,0 +1,13 @@
+.title-block {
+  display: flex;
+  padding: 12px 20px;
+}
+
+.title {
+  color: #5f5f58;
+  /* font-family: NewsReader; */
+  font-size: 32px;
+  font-weight: 600;
+  /* letter-spacing: -0.8px; */
+  line-height: 40px;
+}

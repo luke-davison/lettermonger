@@ -1,0 +1,8 @@
+.app {
+  background: #fff9ea;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  max-width: 390px;
+  width: 100%;
+}

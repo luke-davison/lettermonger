@@ -1,0 +1,159 @@
+.main {
+  padding: 20px;
+}
+
+:root {
+  --color-0: #f0dca8;
+  --color-0-border: #f0dca8;
+  --color-0-text: black;
+  --color-1: #fffd8e;
+  --color-1-border: #cccc00;
+  --color-1-text: black;
+  --color-2: #b8fd8e;
+  --color-2-border: #3bb300;
+  --color-2-text: black;
+  --color-3: #4dfdf9;
+  --color-3-border: #00cccc;
+  --color-3-text: black;
+  --color-4: #ffb0be;
+  --color-4-border: #ff4d76;
+  --color-4-text: black;
+  --color-5: #e9a5f9;
+  --color-5-border: #c61aff;
+  --color-5-text: black;
+  --color-6: #71b6f9;
+  --color-6-border: #0059b3;
+  --color-6-text: black;
+  --color-7: #ff81da;
+  --color-7-border: #cc0099;
+  --color-7-text: black;
+  --color-8: #ffa88e;
+  --color-8-border: #ff5c33;
+  --color-8-text: black;
+  --color-9: #ff817d;
+  --color-9-border: #cc0000;
+  --color-9-text: black;
+  --color-10: #4ddab2;
+  --color-10-border: #009973;
+  --color-10-text: black;
+  --color-11: #ffda6b;
+  --color-11-border: #cc9900;
+  --color-11-text: black;
+  --color-12: #4dec47;
+  --color-12-border: #009900;
+  --color-12-text: black;
+  --color-13: #ffc46b;
+  --color-13-border: #cc7a00;
+  --color-13-text: black;
+  --color-14: #ca9e47;
+  --color-14-border: #805500;
+  --color-14-text: black;
+  --color-15: #bfbdcf;
+  --color-15-border: #7575a3;
+  --color-15-text: #29293d;
+}
+
+.color-0.letter,
+.color-0.scoring-panel {
+  background-color: var(--color-0);
+  border-color: var(--color-0-border);
+  color: var(--color-0-text);
+}
+
+.color-1.letter,
+.color-1.scoring-panel {
+  background-color: var(--color-15);
+  border-color: var(--color-15-border);
+  color: var(--color-1-text);
+}
+
+.color-2.letter,
+.color-2.scoring-panel {
+  background-color: var(--color-2);
+  border-color: var(--color-2-border);
+  color: var(--color-2-text);
+}
+
+.color-3.letter,
+.color-3.scoring-panel {
+  background-color: var(--color-3);
+  border-color: var(--color-3-border);
+  color: var(--color-3-text);
+}
+
+.color-4.letter,
+.color-4.scoring-panel {
+  background-color: var(--color-4);
+  border-color: var(--color-4-border);
+  color: var(--color-4-text);
+}
+
+.color-5.letter,
+.color-5.scoring-panel {
+  background-color: var(--color-5);
+  border-color: var(--color-5-border);
+  color: var(--color-5-text);
+}
+
+.color-6.letter,
+.color-6.scoring-panel {
+  background-color: var(--color-6);
+  border-color: var(--color-6-border);
+  color: var(--color-6-text);
+}
+
+.color-7.letter,
+.color-7.scoring-panel {
+  background-color: var(--color-7);
+  border-color: var(--color-7-border);
+  color: var(--color-7-text);
+}
+
+.color-8.letter,
+.color-8.scoring-panel {
+  background-color: var(--color-8);
+  border-color: var(--color-8-border);
+  color: var(--color-8-text);
+}
+
+.color-9.letter,
+.color-9.scoring-panel {
+  background-color: var(--color-9);
+  border-color: var(--color-9-border);
+  color: var(--color-9-text);
+}
+
+.color-10.letter,
+.color-10.scoring-panel {
+  background-color: var(--color-10);
+  border-color: var(--color-10-border);
+  color: var(--color-10-text);
+}
+
+.color-11.letter,
+.color-11.scoring-panel {
+  background-color: var(--color-11);
+  border-color: var(--color-11-border);
+  color: var(--color-11-text);
+}
+
+.color-12.letter,
+.color-12.scoring-panel {
+  background-color: var(--color-12);
+  border-color: var(--color-12-border);
+  color: var(--color-12-text);
+}
+
+.color-13.letter,
+.color-13.scoring-panel {
+  background-color: var(--color-13);
+  border-color: var(--color-13-border);
+  color: var(--color-13-text);
+}
+
+.color-14.letter,
+.color-14.scoring-panel {
+  background-color: var(--color-14);
+  border-color: var(--color-14-border);
+  color: var(--color-14-text);
+}

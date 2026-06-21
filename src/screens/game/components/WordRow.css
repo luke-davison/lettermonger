@@ -1,0 +1,36 @@
+.word-row {
+  display: flex;
+  gap: 4px;
+  margin-top: 20px;
+  position: relative;
+}
+
+.word-row-background {
+  display: flex;
+  gap: 4px;
+  position: absolute;
+}
+
+.background-cell {
+  background-color: #f0dca8;
+  border: 1px solid #f0dca8;
+  border-radius: 8px;
+  height: 30px;
+  width: 30px;
+  padding: 8px;
+}
+
+.word-row-container {
+  display: flex;
+  gap: 4px;
+  min-height: 48px;
+}
+
+.word-row-letter {
+  width: 47.6px;
+}
+
+.word-row-empty {
+  height: 48px;
+  width: 48px;
+}

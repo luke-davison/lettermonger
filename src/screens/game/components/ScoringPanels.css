@@ -1,0 +1,39 @@
+.scoring-panels {
+  margin-top: 24px;
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.scoring-panel {
+  border: 2px solid black;
+  border-radius: 8px;
+  padding: 12px 14px 12px 10px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60px;
+  filter: drop-shadow(2px 3px 2px #a3a3c2);
+  z-index: 1;
+}
+
+.scoring-panels.focusing .scoring-panel:not(.focused) {
+  filter: grayscale(80%) brightness(80%);
+}
+
+.scoring-panel.focused {
+  z-index: 2;
+  transform: scale(120%);
+}
+
+.scoring-panel-text {
+  text-align: center;
+}
+
+.scoring-panel-value {
+  bottom: 4px;
+  position: absolute;
+  right: 4px;
+  color: grey;
+}
