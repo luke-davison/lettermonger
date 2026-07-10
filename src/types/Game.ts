@@ -15,6 +15,7 @@ export type Letter = {
   ability?: Ability;
   abilityPoints?: number;
   color?: number;
+  isPlaced?: boolean;
 };
 
 export type WordRowLetter = Letter | undefined;

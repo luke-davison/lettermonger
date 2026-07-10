@@ -6,37 +6,28 @@ import { generateId } from "../utils/generateId";
 
 export const DragDropManager = (props: PropsWithChildren) => {
   const [dndId, setDndId] = useState<string | undefined>();
-  const [shopRow, setShopRow] = useShopRow();
-  const [wordRow, setWordRow] = useWordRow();
+  const { shopRow, setShopRow } = useShopRow();
+  const { wordRow, addToWordRow, removeFromWordRow } = useWordRow();
 
-  const onDrop = (place: number | undefined) => {
+  const onDrop = (position: number | undefined) => {
+    console.log(dndId, position);
     if (!dndId) return;
     const letter =
       shopRow.find((letter) => letter.dndId === dndId) ??
       wordRow.find((letter) => letter?.dndId === dndId);
 
     if (letter) {
-      if (place === undefined) {
-        setWordRow(
-          wordRow.map((wordLetter) =>
-            wordLetter?.dndId === dndId ? undefined : wordLetter
-          )
-        );
+      if (position === undefined) {
+        removeFromWordRow(letter);
         setShopRow(
           shopRow.map((shopLetter) =>
-            shopLetter.id === letter.id ? { ...shopLetter, dndId } : shopLetter
+            shopLetter.id === letter.id
+              ? { ...shopLetter, dndId, isPlaced: false }
+              : shopLetter
           )
         );
       } else {
-        const newWordRow = Array.from(wordRow).map((wordLetter) =>
-          wordLetter?.dndId === dndId ? undefined : wordLetter
-        );
-
-        while (newWordRow.length <= place) {
-          newWordRow.push(undefined);
-        }
-        newWordRow[place] = letter;
-        setWordRow(newWordRow);
+        addToWordRow(letter, position);
         setShopRow(
           shopRow.map((shopLetter) =>
             shopLetter.dndId === dndId

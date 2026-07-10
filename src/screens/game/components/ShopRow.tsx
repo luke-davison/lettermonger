@@ -1,13 +1,16 @@
-import { useShopRow } from "../context/ShopRowContext";
+import type { Letter as LetterType } from "../../../types/Game";
 import { Letter } from "./Letter";
 import "./ShopRow.css";
 
-export const ShopRow = () => {
-  const [shopRow] = useShopRow();
+interface ShopRowProps {
+  letters: LetterType[];
+  isExtras?: boolean;
+}
 
+export const ShopRow = ({ letters, isExtras }: ShopRowProps) => {
   return (
-    <div className="shop">
-      {shopRow.map((letter) => (
+    <div className={"shop" + (isExtras ? " shop-extras" : "")}>
+      {letters.map((letter) => (
         <div key={letter.dndId} className="shop-letter">
           <div className="letter-price">${letter.price}</div>
           <Letter letter={letter} />

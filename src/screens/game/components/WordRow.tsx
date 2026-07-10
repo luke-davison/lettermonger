@@ -4,7 +4,7 @@ import { Letter } from "./Letter";
 import "./WordRow.css";
 
 export const WordRow = () => {
-  const [wordRow] = useWordRow();
+  const { wordRow } = useWordRow();
 
   return (
     <div className="word-row">

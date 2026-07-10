@@ -7,5 +7,15 @@ export const ShopRowContext = React.createContext<
 >([[], () => undefined]);
 
 export const useShopRow = () => {
-  return useContext(ShopRowContext);
+  const [shopRow, setShopRow] = useContext(ShopRowContext);
+
+  const topRow = shopRow.filter((letter) => letter.ability !== "Wild");
+  const extrasRow = shopRow.filter((letter) => letter.ability === "Wild");
+
+  return {
+    shopRow,
+    setShopRow,
+    topRow,
+    extrasRow
+  };
 };
